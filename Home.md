@@ -2,7 +2,7 @@ Welcome to the EscapeProject wiki!
 
 1. If the src_image is too big, the program will crash
 
-2. INTERFACE:
+2. INTERFACE: <br>
 class FiniteStateMachine {
 ...
 
