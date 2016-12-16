@@ -19,3 +19,9 @@ getState函数返回一个大小为5的int数组，其元素内容为
 | 2         | preRoomNum | p |
 | 3         | preStateNum | p |
 | 4         | preReact | p |
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
