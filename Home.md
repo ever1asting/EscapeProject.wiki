@@ -4,12 +4,12 @@ Welcome to the EscapeProject wiki!
 
 2. INTERFACE: <br>
 class FiniteStateMachine {
-...
+   ...
 
-public int[] getState() {...}
+    public int[] getState() {...}
 
-...
-}
+    ...
+   }
 
 getState函数返回一个大小为5的int数组，其元素内容为
 
