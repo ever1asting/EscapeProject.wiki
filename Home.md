@@ -6,7 +6,7 @@ Welcome to the EscapeProject wiki!
 class FiniteStateMachine {
    ...
 
-    public int[] getState() {...}
+          public int[] getState() {...}
 
     ...
    }
